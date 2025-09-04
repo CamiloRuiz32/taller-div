@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div</title>
+    <style>
+        div {
+            color: blue;
+            background-color: lightgreen;
+
+        }
+        #div01{
+            color: red;
+            background-color: rgb(33, 135, 143);
+        }
+        .div02{
+            color: rgb(83, 132, 83);
+            background-color: lightblue;
+            width: 80%;
+            right: 50%;
+        }
+        .div03{
+            color: rgb(43, 139, 174);
+            padding: 8px;
+            width: 50%;
+            text-align: center;
+        }
+        .div04{
+            
+            width: 60%;
+            padding: 12px; 
+            border: 2px solid red;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgb(0, 0, 0);
+            color: orange;
+        }
+        div:hover{
+            background-color: lightgray;
+            color: black;
+            font-size: 20px;
+            font-weight: bold;
+            transition: 0.5s;
+        }
+        .div05{
+            display: flex;
+            gap: 8px;
+            padding: 10px;
+        }
+        .divpadre{
+            background-color: rgb(24, 78, 131);
+            padding: 12px;
+            display: flex;
+            gap: 12px;
+        }
+        .divhijo01{
+            background-color: azure;
+            padding: 8px;
+            color: blue;
+            }
+        .divhijo02{
+            background-color: azure;
+            padding: 8px;
+            color: blue;
+            border: 2px solid black;
+            }
+            .divhijo03{
+            background-color: azure;
+            padding: 8px;
+            color: blue;
+            border: 2px solid black;
+            }
+            .divpadre1{
+            background-color: slategray;
+            padding: 12px;
+            gap: 12px;
+            margin: 6px;
+            }
+            .divtio{
+            background-color: lightcoral;
+            padding: 8px;
+            }
+    </style>
+</head>
+<body>
+    <h1>DIV</h1>
+    <div id="div01">Clase de Div</div>
+    <br>
+    <div class="div02">Clase de Div2</div>
+    <br>
+    <div style="color: brown;">Clase de Div3</div>
+    <br>
+    <div>Clase de Div4</div>
+    <br>
+    <div class="div02">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officiis natus aspernatur quod, corporis atque porro doloremque quas repellendus dignissimos exercitationem molestias doloribus amet corrupti quam alias ipsa, earum saepe explicabo!</div>
+    <br>
+    <div class="div03">Actividad DIV</div>
+    <br>
+    <div class="div04">Actividad DIV01</div>
+    <br>
+    <div class="div05">Actividad DIV02</div>
+    <br>
+    <div class="divpadre">
+        <div class="divhijo01">DID 01</div>
+        <div class="divhijo02">DID 02</div>
+        <div class="divhijo03">DID 03</div>
+    </div>
+    <br>
+    <div class="divpadre">
+        <div class="divhijo01">DID 01</div>
+        <div class="divhijo02">DID 02</div>
+        <div class="divhijo03">DID 03</div>
+    </div>
+    <br>
+    <br>
+    <div class="divpadre1">DIV nivel 1 (Abuelo)
+        <div class="divtio">DIV nivel 2 (Padre)
+            <div class="divhijo01">DIV nivel 3 (Hijo)</div>
+        </div>
+        
+        <div class="divtio">DIV nivel 2 (Tio)</div>
+    </div>
+</body>
+</html>
